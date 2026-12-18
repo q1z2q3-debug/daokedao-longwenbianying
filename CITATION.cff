@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: 润泽说 道可道之龙文鞭影
+message: 若引用本书，请依下列格式。
+type: book
+authors:
+  - family-names: 乔
+    given-names: 忠
+    alias: 润泽
+date-released: 2026-12-19
+version: 0.1.0
+license: CC-BY-NC-SA-4.0
+repository-code: https://github.com/q1z2q3-debug/daokedao-longwenbianying
+url: https://q1z2q3-debug.github.io/daokedao-longwenbianying/
+abstract: >-
+  明·萧良有纂辑、杨臣诤增订、清·李恩绶校补《龙文鞭影》的通释读本。
+  三十韵三十章，四联一读，一读一谱；注层三行（出典、断语、旧注折叠），
+  儿童版分人物型、名物型、语典型三模板，家长版逐联拆读。
