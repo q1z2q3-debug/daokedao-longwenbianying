@@ -3,7 +3,7 @@
 蒙学读本。明·萧良有纂辑《蒙养故事》，杨臣诤增订改名，清·李恩绶校补，来集之音注。
 
 - 在线阅读：https://q1z2q3-debug.github.io/daokedao-longwenbianying/
-- 课次表：https://q1z2q3-debug.github.io/daokedao-longwenbianying/课次表.html
+- 课次表：https://q1z2q3-debug.github.io/daokedao-longwenbianying/kecibiao.html
 
 ## 体例（C 案：韵章为纲 · 四联一读）
 

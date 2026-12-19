@@ -372,7 +372,10 @@ def main():
     for c in CHAPTERS:
         open(os.path.join(DOCS, f'chap{c["no"]:02d}.html'), "w", encoding="utf-8").write(chap_page(c, done))
     open(os.path.join(DOCS, "index.html"), "w", encoding="utf-8").write(index_page(done))
-    open(os.path.join(DOCS, "课次表.html"), "w", encoding="utf-8").write(plan_page(done))
+    plan_html = plan_page(done)
+    open(os.path.join(DOCS, "课次表.html"), "w", encoding="utf-8").write(plan_html)
+    # 同一页另出 ASCII 文件名一份：部分服务端与 curl 不转义中文路径会回 400
+    open(os.path.join(DOCS, "kecibiao.html"), "w", encoding="utf-8").write(plan_html)
     print(f'装配完成：{len(lessons)} 读 / {len(CHAPTERS)} 章 / {TOTAL_READS} 读骨架')
 
 
